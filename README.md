@@ -41,7 +41,7 @@
 
 ## Автор
 
-Слава Панкратов — CEO Школы менеджеров «Стратоплан».
+Слава Панкратов — CEO Школы менеджмента «Стратоплан».
 Стратегию изучал в Уортоне (The Wharton School), Йеле (Yale School of Management), Оксфорде (Saïd Business School) и Копенгагенской школе бизнеса (Copenhagen Business School).
 
 ## Атрибуция
